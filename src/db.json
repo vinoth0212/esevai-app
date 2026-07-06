@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "name": "vinoth",
+      "email": "v@gmail.com",
+      "password": "0212",
+      "id": "_O5Uka5Io8Q"
+    },
+    {
+      "name": "Kumar",
+      "email": "k@gmail.com",
+      "password": "1234",
+      "id": "tFTqrU_o6cA"
+    },
+    {
+      "name": "vinoth",
+      "email": "vinoth@gmail.com",
+      "password": "1234",
+      "id": "iq6vcz3"
+    },
+    {
+      "name": "vinoth",
+      "email": "v@gmail.com",
+      "password": "1234",
+      "id": "NMlVMcI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
